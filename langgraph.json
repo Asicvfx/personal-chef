@@ -1,0 +1,7 @@
+{
+  "graphs": {
+    "chef": "./chef/agent.py:agent"
+  },
+  "env": ".env",
+  "python_version": "3.12"
+}
